@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:radial-gradient(circle,#32110f,#090909 70%);
+color:#f5c66a;
+font-family:Arial,sans-serif;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+main{width:100%;padding:20px}
+h1{letter-spacing:8px;color:#e84b36}
+.orb{
+width:210px;height:210px;margin:45px auto;
+border-radius:50%;
+border:5px solid #d94b32;
+box-shadow:0 0 25px #f0442b, inset 0 0 35px #f0442b;
+background:radial-gradient(circle,#ffd08a,#b82e20 45%,#260b09);
+animation:pulse 3s infinite alternate;
+}
+@keyframes pulse{
+from{transform:scale(.94);box-shadow:0 0 20px #e44b32}
+to{transform:scale(1.06);box-shadow:0 0 55px #ff6540}
+}
+button{
+background:#a92d22;color:white;border:1px solid #e6a45b;
+padding:15px 35px;border-radius:30px;font-size:17px;
+}
+p{color:#e9cda0}
+</style>
+</head>
+<body>
+<main>
+<h1>J.A.R.V.I.S.</h1>
+<div class="orb"></div>
+<p>Efendim, sizi bekliyorum.</p>
+<button onclick="alert('JARVIS hazır efendim!')">BAŞLAT</button>
+</main>
+</body>
+</html>
